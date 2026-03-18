@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.navbar {
+    background-color: #333333;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    padding: 0 10px;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+}
+
+.brand {
+    float: left;
+}
+
+.brand a {
+    font-size: 20px;
+    color: #FF305B;
+    font-weight: 600;
+}
+
+.nav-links {
+    float: right;
+
+}
+
+.clr {
+    clear: both;
+}
+
+.nav-list {
+    list-style: none;
+
+
+}
+
+.nav-list li {
+    display: inline-block;
+
+}
+
+.nav-list a {
+    font-size: 19px;
+}
+
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../img/hero\ img.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.contentheader {
+    text-align: center;
+    color: #fff;
+    padding-top: 400px;
+}
+
+.contentheader span {
+    font-size: 20px;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.contentheader h1 {
+    padding: 17px;
+    font-size: 60px;
+    font-family: "Source Sans 3", sans-serif;
+    color: #FF305B;
+
+}
+
+.contentheader p {
+    font-size: 25px;
+
+    font-family: "Source Sans 3", sans-serif;
+}
+.inner-Hello{
+    overflow: hidden;
+    padding-bottom: 20px;
+    
+}
+.Hello{
+    margin-top: 150px;
+    margin-bottom: 150px;
+    
+}
+.Hello-img{
+float: left;
+width: 25%;
+
+
+margin-left: 100px;
+
+}
+.Hello-content{
+    float: right;
+    width: 40%;
+    margin-right: 150px;
+}
+.Hello-img img{
+    width: 100%;
+    
+    
+}
+.border-Hello-img{
+    border: 7px solid #555555;
+    border-radius: 7px;
+    
+}
+.border-Hello-img .layer{
+    position: relative;
+    top: 30px;
+    left: 30px;
+   
+}
+.overlay{
+    background-color:rgba(104, 104, 104, 0.6);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: 1s;
+    
+
+}
+.layer:hover .overlay{
+    top: 0;
+}
+.icons{
+    padding-top: 220px;
+    font-size: 20px;
+    color: #fff;
+}
+.Hello-content h2{
+    color: #333333;
+    font-family: "Source Sans 3", sans-serif;
+    position: relative;
+    padding: 12px;
+    
+    
+
+}
+.Hello-content h2::before{
+    content: "";
+    position: absolute;  
+    top: 12%;
+    left: 0;
+    height: 40px;
+    width: 6px;
+    background-color: #FF305B;
+}
+.Hello-content p{
+    padding-top: 30px;
+    color: #605555;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    line-height: 1.8;
+    border-bottom: 1px dashed #999999;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+}  
+ 
+.Hello-content li{
+float: left;
+width: 50%;
+margin-bottom: 10px;
+font-family: "Roboto", sans-serif;
+
+
+ }
+.Hello-content span{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    color: #333333;
+}
+.Hello-content li a{
+    text-decoration: none;
+    color: black;
+}
+.Hello-content ul{
+    list-style: none;
+    padding-bottom: 20px;
+
+ }
+.btn a{
+    background-color: #FF305B;
+     border: 1px solid #FF305B;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif; 
+    transition: 0.5s;
+    margin-right: 15px;
+}
+.btn a:hover{
+    background-color: orangered;
+}
+.services{
+background-color: #F1F1F1;
+padding-top: 100px;
+padding-bottom: 350px;
+}
+.services-header h2{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 35px;
+    color: #333333;
+    margin-bottom: 20px;
+    
+}
+.services-header h3::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 1px;
+    width: 170px;
+    background-color: #FF305B;   
+    margin: 50px 680px;
+    
+}
+.services-header h3::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 1px;
+    width: 80px;
+    border: 1px solid rgb(255, 48, 91);
+    border-width: 1px 0px;
+    padding: 6px 0;
+    margin: 43px 725px;
+}
+.services-header{
+    position: relative;
+    
+}
+
+.box{
+    margin-top: 40px;
+    width: 23%;
+    text-align: center;
+    float: left;
+    padding: 25px 15px;
+    transition: 0.3s;
+}
+.inner-box i{
+    font-size: 40px;
+    padding: 20px 0;
+}
+.box h3{
+    font-size: 20px;
+    padding-bottom: 20px;
+font-family: "Source Sans 3", sans-serif;
+    color: #333333;
+}
+.box p{
+    color: #333333;
+    font-family: "Roboto", sans-serif;
+  line-height: 1.7;
+}
+.box:hover{
+    background-color: #fff;
+}
+.Portfolio{
+padding: 50px 0;
+}
+.Portfolio-header h2{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    color: #333333;
+    font-size: 35px;
+    margin-top: 40px;
+}
+.Portfolio-header h3::before{
+content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 1px;
+    width: 170px;
+    background-color: #FF305B;   
+    margin: 50px 680px;
+}
+.Portfolio-header h3::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 1px;
+    width: 80px;
+    border: 1px solid rgb(255, 48, 91);
+    border-width: 1px 0px;
+    padding: 6px 0;
+    margin: 43px 725px;
+}
+.Portfolio-header{
+    position: relative;
+}
+.Portfolio-header li{
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    padding-right: 35px;
+
+}
+.Portfolio-header li a{
+    text-decoration: none;
+    color: black;
+    font-family: "Roboto", sans-serif;
+
+}
+.Portfolio-header ul{
+    text-align: center;
+    margin: 70px  0 ;
+    margin-left: 20px;
+}
+#Allpink{
+    color: #FF305B;
+}
+.item{
+    width: 31.6%;
+    float: left;
+    padding-right: 25px;
+    padding-bottom: 25px;
+
+}
+.item img{
+    width: 100%;
+}
+.item-overlay{
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: 1s;
+}
+.item-layer{
+    position: relative;
+    display: block;
+}
+.item-layer:hover .item-overlay{
+background-color:#3333336e;
+}
+.file{
+    text-align: center;
+    width: 24%;
+    float: left;
+}
+.innerfile i{
+    font-size: 32px;
+}
+.innerfile h4{
+    font-size: 35px;
+    font-family: "Roboto", sans-serif;
+    padding: 10px 0;
+    color: #333333;
+}
+.innerfile p{
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    color: #333333;
+    font-weight:600;
+}
+.counter{
+    background-color: #F1F1F1;
+    padding-bottom: 170px;
+    padding-top: 80px;
+}
